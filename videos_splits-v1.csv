@@ -1,0 +1,23 @@
+id,split,canal,percurso,local,tipo_via,duracao_s,frames_revistos,verificado,notas
+6b0RJMysY8c,adaptacao,Maze Discovery,Tortosendo-Covilha,Tortosendo/Covilha,urbana,570,60,nao,
+n_85Mo8PiLw,adaptacao,Maze Discovery,Paul,Paul,urbana,289,60,nao,
+9Iq8IXz4gAc,adaptacao,Maze Discovery,Autocarro-noite,Covilha,urbana,393,60,nao,noite; testa condicoes degradadas
+PdtXxAZi0OQ,adaptacao,Maze Discovery,Autocarro-manha,Covilha,urbana,344,60,nao,pode partilhar percurso com 9Iq8 (mesmo split: ok)
+VMkXovJeztE,adaptacao,EstradaPT,Tortosendo-PocoInferno,Tortosendo,mista,226,60,nao,
+ENMge3dRT8s,adaptacao,JMVC Full Pack,Covilha-Torre,Serra da Estrela,serra,1857,53,nao,
+DddnmWNQenE,adaptacao,Wilson Portugal,Torre-Covilha,Serra da Estrela,serra,2215,60,nao,
+lfVJlS8KHa4,adaptacao,Honda Club Covilha,Covilha-Torre,Serra da Estrela,serra,636,60,nao,
+3V8TF3vGWww,validacao,levy vasconcelos,Serra-levy-2018,Serra da Estrela,serra,233,60,nao,mesmo dia/titulo que Ahiyey e ixMLuw: mesmo percurso
+Ahiyey_zS-Y,validacao,levy vasconcelos,Serra-levy-2018,Serra da Estrela,serra,675,60,nao,idem
+ixMLuw1jtWA,validacao,levy vasconcelos,Serra-levy-2018,Serra da Estrela,serra,187,60,nao,idem
+ZMW5sXM9M9U,validacao,Luis L,Covilha-Caria,Covilha/Caria,mista,146,60,nao,confirmar se tem rua urbana
+FwQVOBLJEXc,teste,jettacpe,Covilha-centro,Covilha,urbana,347,60,nao,
+kV-9DfPbyIc,teste,Travel Livre,Covilha-ruas,Covilha,urbana,1787,60,nao,
+MI785dJ8ips,teste,Dong An,Covilha-cidade,Covilha,urbana,2353,60,nao,FSVZKTfv6hA (mesmo canal) excluido para nao partilhar canal
+A1p4lKpVOZE,teste,Dan Burkhart,Covilha-dashcam,Covilha,urbana,231,60,nao,
+Z402kC5toAQ,teste,Dino Duarte,Covilha-Escort,Covilha,urbana,649,60,nao,qualidade baixa (2012)
+OEe0i_Daixk,teste,2 NOMADES,Estrada-para-Covilha,Covilha,mista,165,60,nao,confirmar se tem rua urbana; trocar se nao tiver
+HkuO_CDO_jA,demo,diasc41 Dashcam,Covilha-Torre,Serra da Estrela,serra,1897,60,nao,fora de toda a avaliacao
+FSVZKTfv6hA,excluido,Dong An,Serra-Estrela-2021,Serra da Estrela,serra,1461,60,nao,sem rua urbana; apagar frames
+CpWV5d0sDho,excluido,Kashif Muhammad Akram,Autoestrada-noite,Covilha,autoestrada,190,60,nao,sem rua urbana; apagar frames
+qkGfJPSwW6U,excluido,yoramedia,Torre-Covilha,Serra da Estrela,serra,75,38,nao,so 75 s e sem rua urbana; apagar frames

@@ -1,0 +1,255 @@
+proyecto: ADAS Covilhã
+estado: CONGELADO (G5)
+creado: '2026-12-09T14:44:14'
+analysis_plan:
+  ruta: docs/analysis_plan.md
+  sha256: 615426d42ad3f0cca31a7e8b1583e199a4c7119fdbef29c2fdd0f8350b68ca90
+  coincide_con_registro: true
+clases:
+- person
+- car
+- bus
+- truck
+- crosswalk
+- lane_line
+- traffic_light
+- traffic_sign
+macro_primario:
+  clases_candidatas:
+  - person
+  - car
+  - bus
+  - truck
+  - traffic_light
+  - traffic_sign
+  criterio: '>=30 instancias en >=3 vídeos del test'
+  marcas: crosswalk y lane_line aparte, AP@50
+E0:
+  yolo26n: yolo26n.pt (COCO, Ultralytics, sin entrenar)
+  ssdlite320: torchvision ssdlite320_mobilenet_v3_large, pesos COCO por defecto
+modelos:
+- exp: E1
+  modelo: yolo26n
+  ck: 0
+  seed: 0
+  ruta: results/experiment_records/yolo26n_E1_seed0_final/weights/best.pt
+  sha256: 83cd30a020092827713552097ee68218af2e24ea80479c99999377e38ea7d9a3
+- exp: E1
+  modelo: yolo26n
+  ck: 1
+  seed: 1
+  ruta: results/experiments/yolo26n_E1_seed1/weights/best.pt
+  sha256: 6b301f2d1a4a6479316c16ea58e1dd3ce0b7446e3faff2cdf3734947d727485a
+- exp: E1
+  modelo: ssdlite320
+  ck: 0
+  seed: 0
+  ruta: results/experiment_records/ssdlite320_E1_seed0/checkpoint_latest.pth
+  sha256: 4c7c7382511ca8c6bed63908e8762a01e0fef11fa7d1e770e2b8a2b4d28b7696
+- exp: E2
+  modelo: yolo26n
+  ck: 0
+  seed: 0
+  ruta: results/experiment_records/yolo26n_E2_ck0_seed0/weights/last.pt
+  sha256: 4af4698234fdff9e70734caa7352a3114728167b95103214596cc577d11d5b09
+- exp: E2
+  modelo: yolo26n
+  ck: 0
+  seed: 1
+  ruta: results/experiment_records/yolo26n_E2_ck0_seed1/weights/last.pt
+  sha256: 547c4320598b73624b41a7031aa812fb22b1aa862f89be7d424c1601a2fde1e0
+- exp: E2
+  modelo: yolo26n
+  ck: 0
+  seed: 2
+  ruta: results/experiment_records/yolo26n_E2_ck0_seed2/weights/last.pt
+  sha256: b107da6006fac413a72729eeb84213c9e2252c62b3c46b902c5c5f62eb034b5b
+- exp: E2
+  modelo: yolo26n
+  ck: 1
+  seed: 0
+  ruta: results/experiment_records/yolo26n_E2_ck1_seed0/weights/last.pt
+  sha256: 7d41b09f7b0acdab71338741b5c3f68ec0c9c446b58cb13f0149f395d0454e0e
+- exp: E2
+  modelo: yolo26n
+  ck: 1
+  seed: 1
+  ruta: results/experiment_records/yolo26n_E2_ck1_seed1/weights/last.pt
+  sha256: 32283f95414428816e1cfa8218e6cbbe9c5eb5915b19e56603ce4a455dbe0ec0
+- exp: E2
+  modelo: yolo26n
+  ck: 1
+  seed: 2
+  ruta: results/experiment_records/yolo26n_E2_ck1_seed2/weights/last.pt
+  sha256: 72a2379001189de15982fcd7b85aba0c088c1b898c02136e1e562ef59df0505a
+- exp: E2_ctrl
+  modelo: yolo26n
+  ck: 0
+  seed: 0
+  ruta: results/experiment_records/yolo26n_E2ctrl_ck0_seed0/weights/last.pt
+  sha256: 9ed57123381bb3b602b1957c855cb6e5f36a0d521e326ee24c6110e9dc379a89
+- exp: E2_ctrl
+  modelo: yolo26n
+  ck: 0
+  seed: 1
+  ruta: results/experiment_records/yolo26n_E2ctrl_ck0_seed1/weights/last.pt
+  sha256: 2f0d88dc2addc7e4f39d77aa3eb8b0b4a54de9386253c9a27b4b2abb05c7a929
+- exp: E2_ctrl
+  modelo: yolo26n
+  ck: 0
+  seed: 2
+  ruta: results/experiment_records/yolo26n_E2ctrl_ck0_seed2/weights/last.pt
+  sha256: cb85edda38b3bd6fba7ab2d545943934c2aeb2a117ba229ef3c747fef2ee5112
+- exp: E2_ctrl
+  modelo: yolo26n
+  ck: 1
+  seed: 0
+  ruta: results/experiment_records/yolo26n_E2ctrl_ck1_seed0/weights/last.pt
+  sha256: 951d6b978a382d4ee8baf12b37ed6b5143511acc56cab42b847b120f1de30d31
+- exp: E2_ctrl
+  modelo: yolo26n
+  ck: 1
+  seed: 1
+  ruta: results/experiment_records/yolo26n_E2ctrl_ck1_seed1/weights/last.pt
+  sha256: 152a8d94a8e9525f9e89b73b3a669414fa4231828dfd2622e5c92d7e2255569d
+- exp: E2_ctrl
+  modelo: yolo26n
+  ck: 1
+  seed: 2
+  ruta: results/experiment_records/yolo26n_E2ctrl_ck1_seed2/weights/last.pt
+  sha256: f6fbfde4b58bd93ae5f4c76623e2474e41d28fdae436de61752c9b10cbc6bd2e
+- exp: E2
+  modelo: ssdlite320
+  ck: 0
+  seed: 0
+  ruta: results/experiment_records/ssdlite320_E2_seed0_corrected/checkpoint_final.pth
+  sha256: 9734884bc9873bfdda5ec8eef0c8ff5cac76a3d5df6dd655a9a1c828f53341a1
+- exp: E2_ctrl
+  modelo: ssdlite320
+  ck: 0
+  seed: 0
+  ruta: results/experiment_records/ssdlite320_E2_ctrl_seed0/checkpoint_final.pth
+  sha256: 6fd13ad358f85b01a007157e86bc5ea6d9f85c34ace58560f32b9b6cfc71d375
+- exp: E2
+  modelo: ssdlite320
+  ck: 0
+  seed: 1
+  ruta: results/experiment_records/ssdlite320_E2_seed1/checkpoint_final.pth
+  sha256: 86b919123924da9f5a25e58422b412326fa33ab63ccf2421ca14a6271527b727
+- exp: E2_ctrl
+  modelo: ssdlite320
+  ck: 0
+  seed: 1
+  ruta: results/experiment_records/ssdlite320_E2_ctrl_seed1/checkpoint_final.pth
+  sha256: 9474fb95f42a60c611aaee63c10368391a432f9cebe29f3ef1ffe0067c1bf699
+- exp: E2
+  modelo: ssdlite320
+  ck: 0
+  seed: 2
+  ruta: results/experiment_records/ssdlite320_E2_seed2/checkpoint_final.pth
+  sha256: f3274bde04b79a4d9c65f600de89ebf42f1d24ecf9d53a3b887aac013c68a5af
+- exp: E2_ctrl
+  modelo: ssdlite320
+  ck: 0
+  seed: 2
+  ruta: results/experiment_records/ssdlite320_E2_ctrl_seed2/checkpoint_final.pth
+  sha256: f0a9a798dfab17d365e77f0de458343db7769c64163ede38625ed3a44e0b2e43
+- exp: curva_n50
+  modelo: yolo26n
+  ck: 0
+  seed: 0
+  ruta: results/experiment_records/yolo26n_curve_n50_ck0_seed0/weights/last.pt
+  sha256: 0dc2853d97a3ea4dc33a9ddb5510b242d14ba300f583f4ccab3915125db9da92
+- exp: curva_n50
+  modelo: yolo26n
+  ck: 0
+  seed: 1
+  ruta: results/experiment_records/yolo26n_curve_n50_ck0_seed1/weights/last.pt
+  sha256: 3fa0ccee4b56d60b1b1167c51b1cdac9f7fda84c9e415f074b7cfbe94a1882e9
+- exp: curva_n50
+  modelo: yolo26n
+  ck: 0
+  seed: 2
+  ruta: results/experiment_records/yolo26n_curve_n50_ck0_seed2/weights/last.pt
+  sha256: fc3f471758058386ec5c440b4a95c342123d7026bd0af6e57720e83151455785
+- exp: curva_n100
+  modelo: yolo26n
+  ck: 0
+  seed: 0
+  ruta: results/experiment_records/yolo26n_curve_n100_ck0_seed0/weights/last.pt
+  sha256: 59beb1bdde141a5d2b1cf44d61ad50262823f75e447c5d33b7181beef22f5e86
+- exp: curva_n100
+  modelo: yolo26n
+  ck: 0
+  seed: 1
+  ruta: results/experiment_records/yolo26n_curve_n100_ck0_seed1/weights/last.pt
+  sha256: 3e98354047ff49e82b66644fdaf3a1424a8f52634210e8420eef0b8e22ffab27
+- exp: curva_n100
+  modelo: yolo26n
+  ck: 0
+  seed: 2
+  ruta: results/experiment_records/yolo26n_curve_n100_ck0_seed2/weights/last.pt
+  sha256: e6c19481589362af9b5c425ae02ab8a6213e211c1d1a858ed5b43175c73abe2b
+- exp: curva_n200
+  modelo: yolo26n
+  ck: 0
+  seed: 0
+  ruta: results/experiment_records/yolo26n_curve_n200_ck0_seed0/weights/last.pt
+  sha256: 90ad78647f90173e98bda471ea51857ba2d855102f97547cf6e3464585224f3c
+- exp: curva_n200
+  modelo: yolo26n
+  ck: 0
+  seed: 1
+  ruta: results/experiment_records/yolo26n_curve_n200_ck0_seed1/weights/last.pt
+  sha256: e70209519178833da074cba6db3a2f75cf1ea5437fc13acd1c01d3e1afe0a416
+- exp: curva_n200
+  modelo: yolo26n
+  ck: 0
+  seed: 2
+  ruta: results/experiment_records/yolo26n_curve_n200_ck0_seed2/weights/last.pt
+  sha256: 53ec992169cad920afb0058d587590150a53fa7e29ae204de46d5fac95766eb0
+parametros_inferencia:
+  yolo26n:
+    imgsz: 640
+    conf_por_experimento:
+      E1: 0.75
+      E2: 0.1
+      E2_ctrl: 0.7
+    conf_para_mAP: 0.001
+    nota: El mAP no usa umbral; el umbral se usa en panel, catálogo de fallos y alertas.
+  ssdlite320:
+    imgsz: 320
+    conf_por_experimento:
+      E1: 0.6
+      E2: 0.45
+      E2_ctrl: 0.75
+    conf_para_mAP: 0.001
+    nota: El mAP no usa umbral; el umbral se usa en panel, catálogo de fallos y alertas.
+  criterio: micro-F1, IoU 0,5, centro de la meseta (F1 ≥ máx − 0.02)
+clasificadores:
+  semaforo: NO IMPLEMENTADO (se declara como limitación)
+  senales: NO IMPLEMENTADO (se declara como limitación)
+alertas:
+  tracker: src/adas/tracker.py
+  reglas: src/adas/alerts.py
+  umbrales:
+    colision_growth_thr: PROVISIONAL (sin etiquetas reales)
+    nota: 'Sin etiquetas reales de riesgo: alertas solo exploratorias.'
+test:
+  estado: NO ANOTADO — no se evalúa
+  imagenes: results/annotations/ADAS_COVILHA_TEST_BLIND_150.zip (sin anotaciones)
+  plan_b: 'Biblia, Plan B: <6 vídeos de test → sin inferencia, descriptivo por vídeo.
+    Evaluación final sobre la validación Covilhã (4 vídeos), BDD val500/eval1500 y
+    sonda de protocolo.'
+  consecuencia: Umbrales elegidos en la misma validación → resultados en Covilhã optimistas
+    y descriptivos.
+aprobado_por:
+- Kevin
+- Tiago
+- Daniel
+- Joaquin
+evaluacion_final:
+  covilha: results/covilha_val_yolo (100 imágenes, 4 vídeos)
+  bdd: results/yolo26n_lr_data (val500) y eval1500 (orig y difuminado)
+  unidad_de_analisis: vídeo; seeds promediadas por checkpoint
+congelado_en: '2026-12-09T16:37:21'

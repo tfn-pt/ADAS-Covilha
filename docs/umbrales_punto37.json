@@ -1,0 +1,56 @@
+{
+  "elegido_en": "validación Covilhã (100 imágenes, 6 clases de objeto)",
+  "criterio": "micro-F1, IoU 0,5, centro de la meseta (F1 ≥ máx − 0.02)",
+  "fecha": "2026-12-09T15:29:26",
+  "umbrales": [
+    {
+      "detector": "yolo26n",
+      "exp": "E1",
+      "conf": 0.75,
+      "F1_en_conf": 0.667,
+      "F1_max": 0.674,
+      "meseta": "0.75–0.80"
+    },
+    {
+      "detector": "yolo26n",
+      "exp": "E2",
+      "conf": 0.1,
+      "F1_en_conf": 0.494,
+      "F1_max": 0.495,
+      "meseta": "0.05–0.10"
+    },
+    {
+      "detector": "yolo26n",
+      "exp": "E2_ctrl",
+      "conf": 0.7,
+      "F1_en_conf": 0.617,
+      "F1_max": 0.633,
+      "meseta": "0.70–0.75"
+    },
+    {
+      "detector": "ssdlite320",
+      "exp": "E1",
+      "conf": 0.6,
+      "F1_en_conf": 0.207,
+      "F1_max": 0.207,
+      "meseta": "0.40–0.85"
+    },
+    {
+      "detector": "ssdlite320",
+      "exp": "E2",
+      "conf": 0.45,
+      "F1_en_conf": 0.019,
+      "F1_max": 0.036,
+      "meseta": "0.05–0.90"
+    },
+    {
+      "detector": "ssdlite320",
+      "exp": "E2_ctrl",
+      "conf": 0.75,
+      "F1_en_conf": 0.198,
+      "F1_max": 0.205,
+      "meseta": "0.60–0.90"
+    }
+  ],
+  "alerta_colision_growth_thr": "PROVISIONAL (sin etiquetas reales)"
+}

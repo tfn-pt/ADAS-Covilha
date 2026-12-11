@@ -1,0 +1,5 @@
+hipótesis,detector,delta_medio_por_video,IC95_t,p_signos,p_minimo_posible,delta_macro,concordancia_signo,LOVO_mismo_signo,n_videos,veredicto
+H2 · E2 − E1,yolo26n,-0.0123328868993055,"[-0.225, +0.201]",1.0,0.125,3.769428508215711e-07,False,False,4,descriptivo (<6 vídeos)
+H3 · E2 − E2_ctrl,yolo26n,0.006088255201731153,"[-0.206, +0.218]",1.0,0.125,0.009881427692203792,True,False,4,descriptivo (<6 vídeos)
+H2 · E2 − E1,ssdlite320,-0.11578652617919993,"[-0.359, +0.128]",0.25,0.125,-0.04736075608588375,True,True,4,descriptivo (<6 vídeos)
+H3 · E2 − E2_ctrl,ssdlite320,-0.08694559306251827,"[-0.310, +0.137]",0.25,0.125,-0.05645811306434681,True,True,4,descriptivo (<6 vídeos)

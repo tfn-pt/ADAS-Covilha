@@ -1,0 +1,27 @@
+# Pastas inteiras
+results/
+videos/
+frames/
+bdd/
+tars/
+__pycache__/
+.ipynb_checkpoints/
+
+# Ficheiros pesados (Modelos, imagens, videos, zips)
+*.pt
+*.pth
+*.zip
+*.tar
+*.gz
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.mov
+*.avi
+*.pdf
+
+# Ficheiros compilados
+*.pyc
+*.pyo
+*.pyd
