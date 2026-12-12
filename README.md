@@ -1,7 +1,9 @@
 
+
 # **ADAS Covilhã — Adaptação de Domínio para Condução Autónoma**
 
 **Avaliação de *Domain Shift* e Esquecimento Catastrófico nas Ruas Mais Íngremes e Estreitas de Portugal**
+<img width="1313" height="392" alt="Captura de ecrã 2026-12-12 012328" src="https://github.com/user-attachments/assets/64c6fe61-e0f8-47a8-bf42-d1ebacd94f2e" />
 
 <p>
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /></a>
