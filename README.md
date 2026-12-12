@@ -3,7 +3,7 @@
 # **ADAS Covilhã — Adaptação de Domínio para Condução Autónoma**
 
 **Avaliação de *Domain Shift* e Esquecimento Catastrófico nas Ruas Mais Íngremes e Estreitas de Portugal**
-<img width="2782" height="772" alt="imagem_upscale_matriculas_desfocadas" src="https://github.com/user-attachments/assets/b9ca5f31-f042-40bc-b502-d2fb116d03b1" />
+<img width="480" height="272" alt="demo" src="https://github.com/user-attachments/assets/30187c06-0d66-49ca-b93e-37b5a081198b" />
 
 
 <p>
@@ -123,7 +123,7 @@ Esta decisão resulta de dois requisitos fundamentais:
 ## 🎥 Demos Visuais
 
 > A demonstração está em `app.py`, distribuída num pacote `.zip` à parte. `TODO` ligação e comando de execução.
-<img width="480" height="272" alt="demo" src="https://github.com/user-attachments/assets/30187c06-0d66-49ca-b93e-37b5a081198b" />
+<img width="2782" height="772" alt="imagem_upscale_matriculas_desfocadas" src="https://github.com/user-attachments/assets/b9ca5f31-f042-40bc-b502-d2fb116d03b1" />
 
 ---
 
