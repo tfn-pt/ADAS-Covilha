@@ -3,6 +3,7 @@
 # **ADAS Covilhã — Adaptación de Dominio para Conducción Autónoma**
 
 **Evaluación de *Domain Shift* y Olvido Catastrófico en las Calles Más Empinadas y Estrechas de Portugal**
+<img width="2782" height="772" alt="imagem_upscale_matriculas_desfocadas" src="https://github.com/user-attachments/assets/5a570547-f6ee-43dc-a525-fbb010d0c52c" />
 
 <p>
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /></a>
@@ -20,6 +21,7 @@
 </p>
 
 </div>
+<img width="500" height="190" alt="UBI_Logo_Symbol" src="https://github.com/user-attachments/assets/3177ea39-232c-446f-a605-438a6bce08ed" />
 
 ---
 
@@ -119,6 +121,8 @@ Esta decisión responde a dos motivos principales:
 ## 🎥 Demos Visuales
 
 > La demo está en `app.py`, distribuida en un paquete `.zip` aparte. `TODO` enlace y comando de ejecución.
+<img width="480" height="272" alt="demo" src="https://github.com/user-attachments/assets/5453c70e-2ce0-4354-a29b-576920bfb4b0" />
+
 
 ---
 
