@@ -1,3 +1,4 @@
+<img width="500" height="190" alt="UBI_Logo_Symbol" src="https://github.com/user-attachments/assets/5bba8415-260a-4392-9c94-a55d72cff7bc" />
 <div align="center">
 
 # **ADAS Covilhã — Adaptação de Domínio para Condução Autónoma**
